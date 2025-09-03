@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Solaris – Let's Connect</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --yellow: #ffce00;
+      --orange: #ff7a00;
+      --deep-blue: #002948;
+      --glass: rgba(255,255,255,0.15);
+      --radius: 1.2rem;
+    }
+    * { font-family: "Poppins", sans-serif; scroll-behavior: smooth; }
+    body {
+      background: linear-gradient(135deg, var(--deep-blue) 0%, #003e6b 40%, #005b99 100%);
+      color: #fff;
+    }
+    html,body{
+        overflow-x: hidden;
+    }
+    section { padding: 80px 0; position: relative; z-index: 1;}
+    .glass-card {
+      background: var(--glass); border: 1px solid rgba(255,255,255,0.25);
+      backdrop-filter: blur(8px); border-radius: var(--radius);
+      padding: 2.5rem 1.5rem; transition: transform 0.25s ease;
+    }
+    .glass-card:hover { transform: translateY(-6px);}
+    .btn-solar {
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      border: none;
+      color: #002948;
+      font-weight: 500;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+    .btn-solar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 22px rgba(0,0,0,0.35);
+      color: #002948;
+    }
+    .icon-box {
+      background: var(--glass); border-radius: 50%; display: inline-flex;
+      align-items: center; justify-content: center; width:48px; height:48px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12); margin-right:12px;
+    }
+     footer {
+      background: #001d33;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    .map-responsive { overflow:hidden; padding-bottom:56.25%; position:relative; height:0;}
+    .map-responsive iframe { left:0; top:0; height:100%; width:100%; position:absolute; border-radius: var(--radius);}
+    @media (max-width:450px) {
+      section { padding: 60px 0;}
+      .glass-card { padding: 1.5rem 1rem; }
+      h1,h2 { font-size:1.75rem;}
+      .map-responsive {padding-bottom:50%;}
+    }
+  </style>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top"
+  style="background: rgba(0,26,48,0.75); backdrop-filter: blur(6px);">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">Solaris</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navCollapse" aria-controls="navCollapse"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Contact Hero -->
+<header class="container vh-100 d-flex align-items-center" id="contact-hero">
+  <div class="row w-100">
+    <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+      <h1 class="headline mb-3"
+        style="background: linear-gradient(135deg, var(--yellow), var(--orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+        Let's Talk Clean Energy!
+      </h1>
+      <p class="lead mb-4">
+        Have questions about solar, or ready for a quote? Reach out – the Solaris team is here to help.
+      </p>
+      <a href="#contact-form" class="btn btn-solar btn-lg">Send a Message</a>
+    </div>
+  </div>
+</header>
+
+<!-- Contact Info & Form -->
+<section class="container" id="contact-form">
+  <div class="row g-5 align-items-center">
+    <div class="col-lg-6">
+      <div class="glass-card" data-aos="fade-right">
+        <h2>Contact Details</h2>
+        <div class="d-flex align-items-center mb-3">
+          <span class="icon-box"><img src="https://img.icons8.com/ios-filled/24/ffce00/phone.png"/></span>
+          <span class="fw-bold">+91 88888 12345</span>
+        </div>
+        <div class="d-flex align-items-center mb-3">
+          <span class="icon-box"><img src="https://img.icons8.com/ios-filled/24/ffce00/secured-letter.png"/></span>
+          <span>hello@solaris.com</span>
+        </div>
+        <div class="d-flex align-items-center mb-3">
+          <span class="icon-box"><img src="https://img.icons8.com/ios-filled/24/ffce00/marker.png"/></span>
+          <span>123 Green Ave, Bengaluru, India</span>
+        </div>
+        <h6 class="mt-4 mb-3">Follow Solaris</h6>
+        <div>
+          <a href="#" class="me-2"><img src="https://img.icons8.com/ios-filled/28/ffce00/facebook-new.png"/></a>
+          <a href="#" class="me-2"><img src="https://img.icons8.com/ios-filled/28/ffce00/instagram-new.png"/></a>
+          <a href="#" class="me-2"><img src="https://img.icons8.com/ios-filled/28/ffce00/linkedin.png"/></a>
+        </div>
+        <h6 class="mt-4 mb-2">Working Hours</h6>
+        <p>Mon–Sat: 9am–7pm<br>Sunday: Closed</p>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <form class="glass-card" data-aos="fade-left" method="post" action="#">
+        <h2 class="mb-4">Message Solaris</h2>
+        <div class="row g-3">
+          <div class="col-md-6"><input type="text" class="form-control" placeholder="Name" required /></div>
+          <div class="col-md-6"><input type="email" class="form-control" placeholder="Email" required /></div>
+          <div class="col-12"><input type="text" class="form-control" placeholder="Subject" /></div>
+          <div class="col-12"><textarea rows="4" class="form-control" placeholder="Your Message"></textarea></div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-solar px-5">Send Message</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Location Map -->
+<section class="container" id="map">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">Our Office</h2>
+  </div>
+  <div class="map-responsive" data-aos="fade-up">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=77.5712%2C12.9766%2C77.5946%2C12.9923&amp;layer=mapnik"
+      style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Brand & About -->
+      <div class="col-md-4">
+        <h4 class="text-white mb-3">Solaris</h4>
+        <p>The company develops quantum dots,  subsequently processed into thin films for converting sunlight into electricity, enabling manufacturers with the ability to fabricate photovoltaic systems alongside their conventional products.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5 class="text-white mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#about" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#products" class="text-white text-decoration-none">Products</a></li>
+          <li><a href="#categories" class="text-white text-decoration-none">Categories</a></li>
+          <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-4">
+        <h5 class="text-white mb-3">Newsletter</h5>
+        <p>Subscribe for updates, offers & tips.</p>
+        <form class="d-flex">
+          <input type="email" class="form-control me-2" placeholder="Enter your email" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <div class="mt-3">
+          <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light mt-4">
+    <p class="mb-0 text-center">© 2025 Solaris - All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, offset: 120, once: true });
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

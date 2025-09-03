@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solaris Products – Clean Energy Solutions</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --yellow: #ffce00;
+      --orange: #ff7a00;
+      --deep-blue: #002948;
+      --glass: rgba(255, 255, 255, 0.15);
+      --radius: 1.2rem;
+    }
+    * { font-family: "Poppins", sans-serif; scroll-behavior: smooth; }
+    body {
+      background: linear-gradient(135deg, var(--deep-blue) 0%, #003e6b 40%, #005b99 100%);
+      color: #fff;
+    }
+    .btn-solar {
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      border: none;
+      color: #002948;
+      font-weight: 500;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+    .btn-solar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 22px rgba(0,0,0,0.35);
+      color: #002948;
+    }
+     footer {
+      background: #001d33;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    .glass-card {
+      background: var(--glass);
+      border: 1px solid rgba(255,255,255,0.25);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      padding: 2.5rem 1.5rem;
+      transition: transform 0.25s ease;
+    }
+    .glass-card:hover { transform: translateY(-6px);}
+    section { padding: 80px 0; position: relative; z-index: 1;}
+    .product-img { object-fit: cover; width: 100%; height: 260px; border-radius: var(--radius);}
+    .star { color: var(--yellow);}
+    @media (max-width: 450px) {
+      section { padding: 60px 0; }
+      .glass-card { padding: 1.5rem 1rem; }
+      .product-img { height: 150px; }
+      h1, h2 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top"
+  style="background: rgba(0,26,48,0.75); backdrop-filter: blur(6px);">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">Solaris</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navCollapse" aria-controls="navCollapse"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#allproducts">All Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Get a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Products Hero -->
+<header class="container vh-100 d-flex align-items-center justify-content-center" id="allproducts">
+  <div class="row w-100">
+    <div class="col-lg-7 mx-auto text-center" data-aos="fade-up">
+      <h1 class="headline mb-3"
+        style="background: linear-gradient(135deg, var(--yellow), var(--orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+        Explore Solaris Products
+      </h1>
+      <p class="lead mb-4">
+        Choose high-efficiency solar panels, smart batteries, and inverters for every need. Designed to save energy, money, and the planet.
+      </p>
+      <a href="#featured" class="btn btn-solar btn-lg">See What's Hot</a>
+    </div>
+  </div>
+</header>
+
+<!-- Featured Products -->
+<section id="featured" class="container">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">Featured Products</h2>
+    <p>Customer favorites and bestsellers</p>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-4" data-aos="zoom-in">
+      <div class="glass-card h-100">
+        <img src="images/half.avif"
+         alt="HelioFlex 450W Panel" class="product-img"/>
+        <h5 class="mt-3">HelioFlex 450W Panel</h5>
+        <p>Top-tier mono-PERC cell design, 22.7% efficiency, 25-year warranty.</p>
+        <div class="mb-2">
+          <span class="star">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+          <span class="ms-2 text-warning">4.0 (180)</span>
+        </div>
+        <div class="d-flex align-items-center justify-content-between">
+          <span class="fw-bold h5 mb-0 text-warning">₹10,500</span>
+          <a href="#contact" class="btn btn-solar btn-sm">Get Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+      <div class="glass-card h-100">
+        <img src="images/lith.webp"
+         alt="LithionX Smart Battery" class="product-img"/>
+        <h5 class="mt-3">LithionX Smart Battery 10kWh</h5>
+        <p>Long-life LFP battery, real-time monitoring, modular, safe and maintenance-free.</p>
+        <div class="mb-2">
+          <span class="star">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="ms-2 text-warning">5.0 (70)</span>
+        </div>
+        <div class="d-flex align-items-center justify-content-between">
+          <span class="fw-bold h5 mb-0 text-warning">₹87,000</span>
+          <a href="#contact" class="btn btn-solar btn-sm">Get Quote</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+      <div class="glass-card h-100">
+        <img src="images/gold.jpg"
+         alt="PureWave Hybrid Inverter" class="product-img"/>
+        <h5 class="mt-3">PureWave Hybrid Inverter</h5>
+        <p>Seamless switch between grid and solar. Remote app controls, up to 8kW load.</p>
+        <div class="mb-2">
+          <span class="star">&#9733;&#9733;&#9733;&#9733;&#189;</span>
+          <span class="ms-2 text-warning">4.5 (90)</span>
+        </div>
+        <div class="d-flex align-items-center justify-content-between">
+          <span class="fw-bold h5 mb-0 text-warning">₹43,500</span>
+          <a href="#contact" class="btn btn-solar btn-sm">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section id="categories" class="container">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">Categories</h2>
+  </div>
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <div class="glass-card h-100">
+        <img src="https://img.icons8.com/ios-filled/70/ffce00/solar-panel.png" />
+        <h6 class="mt-3">Panels & Modules</h6>
+        <p>All types, from rooftops to commercial arrays.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="glass-card h-100">
+        <img src="https://img.icons8.com/ios-filled/70/ffce00/car-battery.png" />
+        <h6 class="mt-3">Batteries & Storage</h6>
+        <p>Reliable batteries for backup and grid independence.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="glass-card h-100">
+        <img src="https://img.icons8.com/ios-filled/70/ffce00/automatic.png" />
+        <h6 class="mt-3">Inverters & Controllers</h6>
+        <p>Smart power management for every scale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- All Products Grid -->
+<section class="container mt-5">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">All Products</h2>
+  </div>
+  <div class="row g-4">
+    <!-- Repeat below card for each product -->
+    <div class="col-md-3" data-aos="zoom-in">
+      <div class="glass-card h-100 text-center d-flex flex-column">
+        <img src="images/usa.jpg"
+          class="product-img mb-3" alt="SunVantage 370W" />
+        <h6 class="mb-1">SunVantage 370W</h6>
+        <p class="small flex-grow-1">Affordable, high-yield polycrystalline panel. 18.5% efficiency.</p>
+        <span class="fw-bold text-warning">₹8,200</span>
+        <a href="#contact" class="btn btn-solar btn-sm mt-2">Get Quote</a>
+      </div>
+    </div>
+    <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+      <div class="glass-card h-100 text-center d-flex flex-column">
+        <img src="images/icro.webp"
+          class="product-img mb-3" alt="EcoSmart Micro Inverter" />
+        <h6 class="mb-1">EcoSmart Micro Inverter</h6>
+        <p class="small flex-grow-1">Transforms DC to AC with 99% efficiency. Compact, Wi-Fi enabled.</p>
+        <span class="fw-bold text-warning">₹12,900</span>
+        <a href="#contact" class="btn btn-solar btn-sm mt-2">Get Quote</a>
+      </div>
+    </div>
+    <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+      <div class="glass-card h-100 text-center d-flex flex-column">
+        <img src="images/flow.jpeg"
+          class="product-img mb-3" alt="SolarFlow Offgrid Kit" />
+        <h6 class="mb-1">SolarFlow Offgrid Kit</h6>
+        <p class="small flex-grow-1">All-in-one kit for remote cabins or backup—panel, inverter, battery.</p>
+        <span class="fw-bold text-warning">₹72,000</span>
+        <a href="#contact" class="btn btn-solar btn-sm mt-2">Get Quote</a>
+      </div>
+    </div>
+    <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+      <div class="glass-card h-100 text-center d-flex flex-column">
+        <img src="images/youth.avif"
+          class="product-img mb-3" alt="VoltPlus Energy Storage 5kWh" />
+        <h6 class="mb-1">VoltPlus Energy Storage 5kWh</h6>
+        <p class="small flex-grow-1">Safe LFP battery, Wi-Fi diagnostics, wall-mounted design.</p>
+        <span class="fw-bold text-warning">₹47,000</span>
+        <a href="#contact" class="btn btn-solar btn-sm mt-2">Get Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact/Quote Section -->
+<section id="contact" class="container">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">Get a Free Quote</h2>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <form class="glass-card" data-aos="fade-up">
+        <div class="row g-3">
+          <div class="col-md-6"><input type="text" class="form-control" placeholder="Name" required /></div>
+          <div class="col-md-6"><input type="email" class="form-control" placeholder="Email" required /></div>
+          <div class="col-12"><input type="text" class="form-control" placeholder="Product (optional)" /></div>
+          <div class="col-12"><textarea rows="4" class="form-control" placeholder="Message"></textarea></div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-solar px-5">Send</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="container">
+  <div class="text-center mb-5">
+    <h2 data-aos="fade-down">Product FAQ</h2>
+  </div>
+  <div class="accordion glass-card" id="faqAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="heading1">
+        <button class="accordion-button collapsed" type="button"
+        data-bs-toggle="collapse" data-bs-target="#collapse1">
+          Which product suits my rooftop/home?
+        </button>
+      </h2>
+      <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Our experts will assess your site, usage needs, and recommend the most effective panel-inverter-battery combo.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="heading2">
+        <button class="accordion-button collapsed" type="button"
+        data-bs-toggle="collapse" data-bs-target="#collapse2">
+          Can I connect these to the grid & net metering?
+        </button>
+      </h2>
+      <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          All Solaris certified products support both off-grid and grid-tie usage, with approved models for net metering.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="heading3">
+        <button class="accordion-button collapsed" type="button"
+        data-bs-toggle="collapse" data-bs-target="#collapse3">
+          Are there EMI & subsidies available?
+        </button>
+      </h2>
+      <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes, we help with paperwork for government subsidies and offer easy monthly payment plans.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Brand & About -->
+      <div class="col-md-4">
+        <h4 class="text-white mb-3">Solaris</h4>
+        <p>The company develops quantum dots,  subsequently processed into thin films for converting sunlight into electricity, enabling manufacturers with the ability to fabricate photovoltaic systems alongside their conventional products.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5 class="text-white mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#about" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#products" class="text-white text-decoration-none">Products</a></li>
+          <li><a href="#categories" class="text-white text-decoration-none">Categories</a></li>
+          <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-4">
+        <h5 class="text-white mb-3">Newsletter</h5>
+        <p>Subscribe for updates, offers & tips.</p>
+        <form class="d-flex">
+          <input type="email" class="form-control me-2" placeholder="Enter your email" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <div class="mt-3">
+          <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light mt-4">
+    <p class="mb-0 text-center">© 2025 Solaris - All Rights Reserved</p>
+  </div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, offset: 120, once: true });
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
